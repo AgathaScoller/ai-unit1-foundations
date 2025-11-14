@@ -1,0 +1,7 @@
+dados = [100, 25, 40, 10, 55, 30]
+Loop: 100 > 50 → break → interrompe antes de somar ou adicionar.
+Resultado:
+Total acumulado: 0
+Valores selecionados: []
+
+
